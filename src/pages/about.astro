@@ -1,0 +1,22 @@
+---
+import Layout from '../layouts/Layout.astro';
+import ProjectCard from '../components/ProjectCard.astro'
+---
+<Layout title = "About me">
+    <h1>About me:</h1>
+    <p>I'm a evil lizard who will take over the world some day (:&lt; </p>
+
+    <div class="cards">
+        <ProjectCard name="BnR" about="A short game about robbing your local supermarket" tag="Godot"/>
+        <ProjectCard name="Coming soon..." about="Another game for the MFG jam!" />
+    </div>
+
+    <style>
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1rem;
+            padding: 2rem;
+        }
+    </style>
+</Layout>

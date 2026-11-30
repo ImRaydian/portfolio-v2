@@ -1,11 +1,130 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import LinkCard from '../components/LinkCard.astro'
 ---
+<Layout title = "About me">
+    <section id="hero">
+        <p id="reroll"><i>Reroll</i></p>
+        <h1 class="hero-title"><span id="welcomer">Heyo!</span> <span class="name">I'm Stan</span></h1>
+        <p>I've coded <span id="rotating-text">Discord bots</span></p>
 
-<Layout>
-	<Welcome />
+        <p>---</p>
+        <a class="simple-button" href="/simple">Simple mode</a><br>
+        <a class="simple-button" href="/simple">(For low vision)</a>
+
+        <div class="cards">
+            <LinkCard name="About me" link="/about" />
+        </div>
+    </section>
+
+    <style>
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(1, minmax(0, 1fr));
+            gap: 1rem;
+            padding: 2rem;
+        }
+        #reroll {
+            color: #ffffffac;
+            cursor: pointer;
+        }
+
+        #welcomer.swap {
+            animation: drop 0.5s ease;
+        }
+
+        @keyframes drop {
+            0% {opacity: 0; transform: translateY(-0.5em);}
+            60% {transform: translateY(0.1em);}
+            100% {opacity: 1; transform: none;}
+        }
+
+        #rotating-text {
+            display: inline-block;
+        }
+
+        #rotating-text.swap {
+            animation: drop 0.5s ease;
+        }
+
+        @keyframes drop {
+            0% {opacity: 0; transform: translateY(-0.5em);}
+            60% {transform: translateY(0.1em);}
+            100% {opacity: 1; transform: none;}
+
+        }
+
+        #hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        #hero h1,
+        #hero p {
+            animation: fade-in 1.25s ease-out both;
+        }
+
+        #hero p {
+            animation-delay: 0.5s;
+        }
+
+        @keyframes fade-in {
+            from {opacity: 0; transform: translateY(10px);}
+            to {opacity: 1; transform: none;}
+        }
+
+        @keyframes fade-out {
+            from {opacity: 1; transform: translateY(10px);}
+            to {opacity: 0; transform: none;}
+        }
+    </style>
+
+    <script>
+        //hero showcase
+        const words = ["Discord Bots", "Free Alternatives", "Games", "This Website"];
+        const el = document.getElementById("rotating-text");
+        let i = 0;
+
+        setInterval(() => {
+            i = (i + 1) % words.length;
+            el.textContent = words[i];
+
+            el.classList.remove("swap");
+            void el.offsetWidth;
+            el.classList.add("swap");
+        }, 2500);
+
+        //hero reroll
+        const greetingsBase = ["Heyo!", "Hi there!", "Welcome :D", "Olá!", "こんにちは!", "Ahoy!", "Howdy!", "Hi!", "Hello!", "Hey!"]
+        let greetings = [...greetingsBase];
+
+        const rerollBtn = document.getElementById("reroll")
+        const greeting = document.getElementById("welcomer")
+
+        rerollBtn.addEventListener('click', () => {
+        let randomIndex;
+
+        if (greetings.length === 0) {
+            console.warn("Greetings is empty, refreshing...");
+            greetings = [...greetingsBase];
+        }
+
+        do {
+            randomIndex = Math.floor(Math.random() * greetings.length);
+        } while (greetings[randomIndex] === greeting.textContent);
+
+        greeting.textContent = greetings[randomIndex];
+        greetings.splice(randomIndex, 1);
+        console.log("Hero greeting updated. The available greetings are now:")
+        console.log(greetings)
+
+        greeting.classList.remove("swap");
+        void greeting.offsetWidth;
+        greeting.classList.add("swap");
+        });
+    </script>
 </Layout>
