@@ -1,0 +1,22 @@
+---
+const { name } = Astro.props
+const { about } = Astro.props
+const { link } = Astro.props
+const { fill } = Astro.props
+const { border } = Astro.props
+---
+
+<div class="card">
+    <a href={ link }><h3>{ name }</h3></a>
+    <a href={ link }><p>{ about }</p></a>
+</div>
+
+<style>
+    .card {
+        padding: 0.5rem;
+        text-align: center;
+        border: 3px solid rgb(157, 13, 13);
+        border-radius: 20;
+        background-color: rgba(215, 12, 9, 0.276);
+    }
+</style>

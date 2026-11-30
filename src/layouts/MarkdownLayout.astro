@@ -1,0 +1,48 @@
+---
+import '../styles/markdown.css';
+import { Breadcrumbs } from "astro-breadcrumbs";
+import "astro-breadcrumbs/breadcrumbs.css";
+const { frontmatter } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="icon" href="/favicon.ico" />
+		<meta name="generator" content={Astro.generator} />
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+	    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    	<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+		<title>{ frontmatter.title }</title>
+	</head>
+	<body>
+		<nav>
+			<Breadcrumbs>
+				<svg
+					slot="separator"
+					xmlns="http://www.w3.org/2000/svg"
+					width="24"
+					height="24"
+					viewBox="0 0 24 24"
+					fill="none"
+					stroke="currentColor"
+					stroke-width="2"
+					stroke-linecap="round"
+					stroke-linejoin="round"
+					><polyline points="9 18 15 12 9 6"></polyline>
+				</svg>
+			</Breadcrumbs>
+		</nav>
+        <section id="content">
+            <slot />
+        </section>
+	</body>
+</html>
+
+<style is:global>
+	nav {
+    	border-bottom: 1px solid rgba(140, 0, 255, 0.251);
+	}
+</style>

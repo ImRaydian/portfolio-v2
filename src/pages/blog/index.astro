@@ -1,0 +1,29 @@
+---
+import Layout from "../../layouts/Layout.astro"
+import BlogCard from "../../components/BlogCard.astro";
+---
+
+<Layout title="Blog">
+    <section id="content">
+        <p><i>Under construction!</i></p>
+        <h1>Blog articles:</h1>
+        <div class="cards">
+            <BlogCard link="/blog/posts/post-1" name="A new website" about="I remade my whole website using Astro!"/>
+        </div>
+    </section>
+
+    <style>
+        #content {
+            min-height: 100vh;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1rem;
+            padding: 2rem;
+        }
+    </style>
+</Layout>

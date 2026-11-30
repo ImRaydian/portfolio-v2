@@ -1,0 +1,37 @@
+body {
+    background-color: black;
+    background-image:
+        linear-gradient(#0a0a0fb3, #000000b3),
+        url("../assets/background.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        color: white;
+    font-family: "JetBrains Mono", monospace;
+    min-height: 100vh;
+}
+
+a:link {
+    color: rgb(118, 131, 216);
+    background-color: transparent;
+    text-decoration: none;
+}
+
+a:visited {
+	color: rgb(190, 66, 204);
+	background-color: transparent;
+	text-decoration: none;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
