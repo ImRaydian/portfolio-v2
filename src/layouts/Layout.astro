@@ -12,6 +12,9 @@ import "astro-breadcrumbs/breadcrumbs.css";
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="generator" content={Astro.generator} />
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+	    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    	<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
 		<title>{ title }</title>
 	</head>
 	<body>
@@ -39,7 +42,7 @@ import "astro-breadcrumbs/breadcrumbs.css";
 
 <style is:global>
 	nav {
-    	border-bottom: 1px solid rgba(255, 0, 0, 0.587);
+    	border-bottom: 1px solid rgba(140, 0, 255, 0.251);
 	}
 	body {
 		background-color: black;
@@ -50,7 +53,7 @@ import "astro-breadcrumbs/breadcrumbs.css";
 			background-position: center;
 			background-repeat: no-repeat;
 			color: white;
-		min-height: 100vh;
+		font-family: "JetBrains Mono", monospace;
 	}
 	a:link {
 		color: rgb(118, 131, 216);
