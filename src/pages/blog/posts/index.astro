@@ -1,0 +1,32 @@
+---
+import Layout from "../../../layouts/Layout.astro"
+import BlogCard from "../../../components/BlogCard.astro";
+
+const allPosts = Object.values(import.meta.glob('./*.md', { eager: true }))
+    .sort((a: any, b: any) => new Date(b.frontmatter.pubDate) - new Date(a.frontmatter.pubDate))
+---
+
+<Layout title="Blog">
+    <section id="content">
+        <p><i>Under construction!</i></p>
+        <h1>Blog articles:</h1>
+        <div class="cards">
+            {allPosts.map((post: any) => <BlogCard link={String(post.url)} name={String(post.frontmatter.title)} />)}
+        </div>
+    </section>
+
+    <style>
+        #content {
+            min-height: 100vh;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1rem;
+            padding: 2rem;
+        }
+    </style>
+</Layout>

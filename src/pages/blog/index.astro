@@ -1,6 +1,6 @@
 ---
 import Layout from "../../layouts/Layout.astro"
-import BlogCard from "../../components/BlogCard.astro";
+import LinkCard from "../../components/LinkCard.astro";
 ---
 
 <Layout title="Blog">
@@ -8,7 +8,8 @@ import BlogCard from "../../components/BlogCard.astro";
         <p><i>Under construction!</i></p>
         <h1>Blog articles:</h1>
         <div class="cards">
-            <BlogCard link="/blog/posts/post-1" name="A new website" about="I remade my whole website using Astro!"/>
+            <LinkCard link="blog/posts" name="See all blogs (Sorted by latest)" />
+            <LinkCard link="blog/tags" name="Search for a blog by tag" />
         </div>
     </section>
 
@@ -21,7 +22,7 @@ import BlogCard from "../../components/BlogCard.astro";
         }
         .cards {
             display: grid;
-            grid-template-columns: repeat(4, minmax(0, 1fr));
+            grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 1rem;
             padding: 2rem;
         }
