@@ -8,7 +8,7 @@ const tags = [...new Set(allPosts.map((post: any) => post.frontmatter.tags).flat
     <h1>All used tags</h1>
     <div class="cards">
         {tags.map((tag) => (
-            <BlogCard link={`./tags/${tag}`} name={tag} />
+            <BlogCard link={`./${tag}`} name={tag} />
         ))}
     </div>
 

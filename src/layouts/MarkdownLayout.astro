@@ -41,7 +41,7 @@ import Footer from '../components/Footer.astro';
             <p><i>{ frontmatter.description}
 				<br><code>Published on: {frontmatter.pubDate.toString().slice(0,10)} </code></i>
 			{frontmatter.tags.map((tag: any) => (
-				<code><a href={`../tags/${tag}`}>#{tag} </a></code>
+				<code><a href={`../../tags/${tag}`}>#{tag} </a></code>
 			))}</p>
             
 			<slot />
