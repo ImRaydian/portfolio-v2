@@ -88,6 +88,32 @@ import LinkCard from '../components/LinkCard.astro'
             from {opacity: 1; transform: translateY(10px);}
             to {opacity: 0; transform: none;}
         }
+
+        body::before {
+            content: "";
+            position: fixed;
+            inset: -50%;
+            z-index: -1;
+            pointer-events: none;
+            background: conic-gradient(
+                from 0deg at 50% 50%,
+                transparent 0deg,
+                #5511b426 20deg,
+                transparent 40deg,
+                transparent 120deg,
+                #5511b426 140deg,
+                transparent 160deg,
+                transparent 240deg,
+                #5511b426 260deg,
+                transparent 280deg
+            );
+            filter: blur(40px);
+            animation: spin 60s linear infinite;
+        }
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
     </style>
 
     <script>
