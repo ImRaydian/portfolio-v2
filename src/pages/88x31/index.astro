@@ -1,0 +1,44 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+import wb_me from '../../assets/badges/raydian8831.png';
+import wb_thewb from '../../assets/badges/88x31.png';
+import wb_linuxnow from '../../assets/badges/linuxnow2.gif';
+import wb_3ds from '../../assets/badges/nintendo-3ds.png';
+import wb_ilikefrogs from '../../assets/badges/ilikefrogs.png';
+import wb_oricade from '../../assets/badges/oricade.png';
+import wb_kde from '../../assets/badges/kde.gif';
+---
+
+<Layout title="My 88x31s">
+    <section id="content">
+        <h1>Little buttons</h1>
+        <p><i>Some may open a new tab</i></p>
+
+        <h2>Badges I made</h2>
+        <a href="https://stanfoc.dev"><img src={ wb_me.src } alt="A purple & black rift on a blue background" width=88 height=31)></a>
+
+        <h2>Friends</h2>
+        <p>;-;<br></p>
+
+        <h2>Stuff I like / relate to</h2>
+        <a href="https://eightyeightthirty.one/" target="_blank"><img src={ wb_thewb.src } alt="eightyeightthirty.one logo" width=88 height=31)></a>
+        <a href="https://bazzite.gg/" target="_blank"><img src={ wb_linuxnow.src } alt="Linux now!" width=88 height=31)></a>
+        <a href="https://3ds.hacks.guide/" target="_blank"><img src={ wb_3ds.src } alt="Nintendo 3ds logo" width=88 height=31)></a>
+        <br>
+        <img src={ wb_ilikefrogs.src } alt="I love frogs" width=88 height=31>
+        <a href="https://www.youtube.com/@Oricade" target="_blank"><img src={ wb_oricade.src } alt=">.-"></a>
+        <a href="https://kde.org/"><img src={ wb_kde.src } alt="Use KDE now!"></a>
+
+    </section>
+
+    <style>
+        h1, p, h2 {
+            text-align: center;
+            justify-content: center;
+            align-items: center;
+            display: flex;
+            flex-direction: column;
+        }
+    </style>
+</Layout>
