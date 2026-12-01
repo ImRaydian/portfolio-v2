@@ -12,7 +12,12 @@
     "astro": "astro"
   },
   "dependencies": {
+    "@astrojs/rss": "^4.0.19",
     "astro": "^7.4.13",
-    "astro-breadcrumbs": "^3.4.2"
+    "astro-breadcrumbs": "^3.4.2",
+    "sanitize-html": "^2.18.2"
+  },
+  "devDependencies": {
+    "wrangler": "^4.169.1"
   }
 }

@@ -3,6 +3,7 @@ import '../styles/markdown.css';
 import { Breadcrumbs } from "astro-breadcrumbs";
 import "astro-breadcrumbs/breadcrumbs.css";
 const { frontmatter } = Astro.props;
+import Footer from '../components/Footer.astro';
 ---
 <!doctype html>
 <html lang="en">
@@ -37,12 +38,14 @@ const { frontmatter } = Astro.props;
 		</nav>
         <section id="content">
 			<h1>{frontmatter.title}</h1>
-            <p><i>Published on: {frontmatter.pubDate.toString().slice(0,10)} </i>
+            <p><i>{ frontmatter.description}
+				<br><code>Published on: {frontmatter.pubDate.toString().slice(0,10)} </code></i>
 			{frontmatter.tags.map((tag: any) => (
 				<code><a href={`../tags/${tag}`}>#{tag} </a></code>
 			))}</p>
             
 			<slot />
+			<Footer />
         </section>
 	</body>
 </html>

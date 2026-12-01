@@ -11,7 +11,7 @@ const allPosts = Object.values(import.meta.glob('./*.md', { eager: true }))
         <p><i>Under construction!</i></p>
         <h1>Blog articles:</h1>
         <div class="cards">
-            {allPosts.map((post: any) => <BlogCard link={String(post.url)} name={String(post.frontmatter.title)} />)}
+            {allPosts.map((post: any) => <BlogCard link={String(post.url)} name={String(post.frontmatter.title)} about={String(post.frontmatter.description)}/>)}
         </div>
     </section>
 

@@ -1,25 +1,43 @@
 ---
 layout: ../../../layouts/MarkdownLayout.astro
-title: 'My First Blog Post'
+title: 'My Thoughts on the Hour of Code Rebrand'
+description: 'Why do people think AI needs to go in everything?'
 pubDate: 2026-11-30
-description: 'This is the first post of my new Astro blog.'
-author: 'Astro Learner'
-image:
-    url: 'https://docs.astro.build/assets/rose.webp'
-    alt: 'The Astro logo on a dark background with a pink glow.'
-tags: ["astro", "blogging", "learning-in-public"]
+tags: ["opinion", "AI"]
 ---
 
-Welcome to my _new blog_ about learning Astro! Here, I will share my learning journey as I build a new website.
+---
 
-## What I've accomplished
+So this week I opened the [Hour of Code website](https://code.org/en-US/hour-of-code) and to my suprise I saw the worst header ever
 
-1. **Installing Astro**: First, I created a new Astro project and set up my online accounts.
+***"The Hour of Code is now the Hour of AI"***
 
-2. **Making Pages**: I then learned how to make pages by creating new `.astro` files and placing them in the `src/pages/` folder.
+They say they are empowering students to become the next generation of innovators with AI.
 
-3. **Making Blog Posts**: This is my first blog post! I now have Astro pages and Markdown posts!
+But I say, the students aren't the *"innovators"* at that point. It's the AI!
 
-## What's next
+---
 
-I will finish the Astro tutorial, and then keep adding more posts. Watch this space for more to come.cmd
+They even had the audacity to call the change to *Hour of AI* **"A Global Movement"**.
+
+Just to make it worse if you read the *"Why this matters"* section on the [Hour of AI website](https://hourofai.org/en-US) they say:
+
+> "And yes — AI can be fun"
+>
+> "From ***building in Minecraft*** to ***creating AI-generated art***..."
+
+Why do people spend time making things in Minecraft and drawing beautiful art?
+
+To express yourself! To use your creativity and make something that is yours!
+
+Q: What is the fun in having an AI do that for you?
+
+A: ***There is no fun in that.***
+
+---
+
+Anyways, there is another [***PauseAI March Against Extinction*** in **~April of 2027**](https://luma.com/pauseai-april-27)
+
+Also check [PauseAI's Website](https://pauseai.info/) if April 2027 has passed and you are still alive.
+
+Cheers to another day of the human race.
