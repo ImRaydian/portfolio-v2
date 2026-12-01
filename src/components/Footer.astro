@@ -1,3 +1,13 @@
+---
+import { execSync } from "node:child_process";
+
+const hash = execSync("git rev-parse HEAD").toString().trim();
+const shorthash = execSync("git rev-parse --short HEAD").toString().trim();
+const message = execSync("git log -1 --pretty=%s").toString().trim();
+---
 <footer>
-    <p><i>Verify my online identities: <a href="https://keyoxide.org/C2EEEE6E779C5706546E931A66A2C37CDD4087F1">https://keyoxide.org/C2EEEE6E779C5706546E931A66A2C37CDD4087F1</a></i></p>
+    <p><code>
+        Made with ❤️ and <a href="https://astro.build/">Astro</a><br>
+        <a href={`https://github.com/ImRaydian/portfolio-v2/commit/${hash}`}>Latest commit: {shorthash}<br><i>"{message}"</i></a>
+    </code></p>
 </footer>
