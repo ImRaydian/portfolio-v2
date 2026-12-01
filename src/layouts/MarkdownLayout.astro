@@ -37,10 +37,9 @@ const { frontmatter } = Astro.props;
 		</nav>
         <section id="content">
 			<h1>{frontmatter.title}</h1>
-            <p><i>Published on: {frontmatter.pubDate.toString().slice(0,10)}</i></p>
-			
-			<p>{frontmatter.tags.map((tag: any) => (
-				<code><a href={'../tags'}>#{tag} </a></code>
+            <p><i>Published on: {frontmatter.pubDate.toString().slice(0,10)} </i>
+			{frontmatter.tags.map((tag: any) => (
+				<code><a href={`../tags/${tag}`}>#{tag} </a></code>
 			))}</p>
             
 			<slot />
