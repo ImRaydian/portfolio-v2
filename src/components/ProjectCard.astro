@@ -2,10 +2,11 @@
 const { name } = Astro.props
 const { about } = Astro.props
 const { tag } = Astro.props
+const { link } = Astro.props
 ---
 
 <div class="card">
-    <h3>{ name }</h3>
+    <h3><a href={link}>{ name }</a></h3>
     <p>{ about }</p>
     <p id="tag"><i>{ tag }</i></p>
 </div>

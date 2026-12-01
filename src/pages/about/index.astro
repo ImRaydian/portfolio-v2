@@ -3,13 +3,19 @@ import Layout from '../../layouts/Layout.astro';
 import ProjectCard from '../../components/ProjectCard.astro'
 ---
 <Layout title = "About me">
-    <h1>About me:</h1>
-    <p>I'm a evil lizard who will take over the world some day (:&lt; </p>
+    <section id="content">
+        <h1>About me</h1>
+        <p>I'm a evil lizard who will take over the world some day (:&lt; </p>
+        <p>
+            I'm a self taught programmer, started off just from some python books!<br>
+            Learning with every project, day after day. (this website was JavaScript, then Astro)
+        </p>
 
-    <div class="cards">
-        <ProjectCard name="BnR" about="A short game about robbing your local supermarket" tag="Godot"/>
-        <ProjectCard name="Coming soon..." about="Another game for the MFG jam!" tag="Soon!"/>
-    </div>
+        <h1>Projects:</h1>
+        <div class="cards">
+            <ProjectCard name="Bagged and Ravenous" about="A short game about robbing your local supermarket" tag="Godot" link="https://imraydian.itch.io/bagged-and-ravenous"/>
+            <ProjectCard name="Coming soon..." about="Another game for The MFG Gambler's Jam!" tag="Soon!"/>
+        </div>
 
     <style>
         .cards {
@@ -19,4 +25,35 @@ import ProjectCard from '../../components/ProjectCard.astro'
             padding: 2rem;
         }
     </style>
+
+        <h1>Contact me:</h1>
+        <p>
+            Email me at: <a href="maltio:stan@stanfoc.dev">stan@stanfoc.dev</a><br>
+        </p>
+        <p>
+            I also accept PGP mail:<br>
+            <a href="/public.asc"><code>C2EE EE6E 779C 5706 546E 931A 66A2 C37C DD40 87F1</code></a>
+        </p>
+        <p><a href="https://keyoxide.org/C2EEEE6E779C5706546E931A66A2C37CDD4087F1">You can also click here to verify my online identities.</a></p>
+    </section>
+
+    <style>
+        #content {
+            min-height: 100vh;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1rem;
+            padding: 2rem;
+
+            /* Remove the below to de-center the project cards but keep size the same */
+            display: flex;
+            justify-content: center;
+        }
+</style>
 </Layout>
