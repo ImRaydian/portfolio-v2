@@ -16,7 +16,7 @@ Contributions, issues and feature requests are welcome!<br />Feel free to check 
 ## 📝 License
 
 Copyright © 2026 [Raydian](https://github.com/ImRaydian).<br />
-This project is [GPL--3.0](https://www.gnu.org/licenses/gpl-3.0.en.html) licensed.
+This project is [GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.en.html) licensed.
 
 ***
 _This README was generated with ❤️ by [readme-md-generator](https://github.com/kefranabg/readme-md-generator)_
