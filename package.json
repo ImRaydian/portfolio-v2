@@ -15,7 +15,7 @@
     "@astrojs/rss": "^4.0.20",
     "astro": "^7.5.1",
     "astro-breadcrumbs": "^3.4.2",
-    "sanitize-html": "^2.18.2"
+    "sanitize-html": "^2.19.0"
   },
   "devDependencies": {
     "wrangler": "^4.176.0"
