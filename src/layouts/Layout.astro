@@ -47,3 +47,39 @@ import Footer from '../components/Footer.astro';
     	border-bottom: 1px solid rgba(140, 0, 255, 0.251);
 	}
 </style>
+
+<script>
+	// Source - https://stackoverflow.com/a/71574964
+	// Posted by Lonnie Best, modified by community. See post 'Timeline' for change history
+	// Retrieved 2026-12-27, License - CC BY-SA 4.0
+	// Changes: Changed url to google.com
+
+	function createCheckKeyPressFunction()
+	{
+	let timeout;
+	let escTime = 0;
+	function checkKeyPressed(evt)
+	{
+		if (evt.key === "Escape")
+		{
+		console.log("Escape Detected");
+		window.clearTimeout(timeout);
+		escTime += 1;
+		timeout = window.setTimeout(()=>
+		{
+			escTime = 0;
+			console.log("Escape count reset to zero, due to timeout.");
+		}, 1000);
+		}
+		if (escTime === 3) {
+		let url = "https://google.com/";
+		console.log(url);
+		window.location.replace(url);      
+		escTime = 0;
+		}
+	}
+	return checkKeyPressed;
+	}
+	let checkKeyPressed = createCheckKeyPressFunction();
+	window.addEventListener("keydown", checkKeyPressed, false);
+</script>
